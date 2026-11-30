@@ -672,6 +672,44 @@ td strong { color: #315347; }
 .po-item > span { color: #929d96; font-size: 8px; }
 .po-form-help { margin: 0; color: #8a7463; font-size: 10px; }
 
+.purchase-requests-page { min-width: 0; }
+.pr-summary { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+.pr-directory-header { align-items: center; }
+.pr-filters { display: flex; align-items: center; gap: 8px; }
+.pr-status-filter select { min-height: 34px; padding: 0 10px; border: 1px solid #dfe4dc; border-radius: 3px; background: #fff; color: #315347; font-size: 10px; }
+.purchase-request-table { min-width: 930px; }
+.purchase-request-table th:nth-child(1) { width: 17%; }
+.purchase-request-table th:nth-child(2) { width: 15%; }
+.purchase-request-table th:nth-child(3) { width: 15%; }
+.purchase-request-table th:nth-child(4) { width: 8%; }
+.purchase-request-table th:nth-child(5) { width: 17%; }
+.purchase-request-table th:nth-child(6) { width: 12%; }
+.pr-actions { display: flex; align-items: center; gap: 8px; }
+.pr-actions button { padding: 4px 0; border: 0; background: transparent; color: #39705c; font-size: 8px; font-weight: 700; white-space: nowrap; }
+.pr-actions button:hover { text-decoration: underline; }
+.pr-actions button:disabled { cursor: wait; opacity: 0.55; }
+.pr-actions .pr-reject-action { color: #9a5148; }
+.pr-detail-panel { padding: 12px 18px 16px; border-top: 1px solid #e6e9e2; background: #f8f9f5; }
+.pr-detail-heading { display: flex; justify-content: space-between; gap: 16px; padding-bottom: 8px; color: #315347; font-size: 9px; }
+.pr-detail-heading span { color: #929d96; }
+.pr-item-row { display: flex; justify-content: space-between; gap: 12px; padding: 8px 0; border-top: 1px solid #e8ebe4; font-size: 9px; }
+.pr-item-row strong { color: #315347; }
+.pr-item-row span { color: #77837c; }
+.pr-modal { width: min(100%, 680px); }
+.pr-items-editor { display: grid; gap: 10px; }
+.pr-items-editor-heading { display: flex; align-items: center; justify-content: space-between; gap: 12px; color: #40574c; font-size: 10px; }
+.pr-add-item { padding: 4px 0; border: 0; background: transparent; color: #39705c; font-size: 9px; font-weight: 700; }
+.pr-add-item:hover { color: #a55c43; }
+.pr-edit-item-row { display: grid; grid-template-columns: minmax(0, 1fr) 120px 30px; align-items: end; gap: 10px; padding: 10px; border: 1px solid #e2e7df; border-radius: 3px; background: #fff; }
+.pr-edit-item-row label { display: grid; gap: 6px; color: #40574c; font-size: 9px; font-weight: 700; }
+.pr-edit-item-row label > span { color: #b15e48; }
+.pr-edit-item-row select,
+.pr-edit-item-row input { width: 100%; min-height: 36px; padding: 7px 9px; border: 1px solid #d6ddd4; border-radius: 3px; outline: 0; background: #fff; color: #203b33; font-size: 10px; font-weight: 400; }
+.pr-edit-item-row select:focus,
+.pr-edit-item-row input:focus { border-color: #34715d; box-shadow: 0 0 0 2px rgb(52 113 93 / 10%); }
+.pr-remove-item { width: 29px; height: 29px; margin-bottom: 3px; border: 1px solid #e2d2ce; border-radius: 3px; background: #fff; color: #9a5148; font-size: 17px; }
+.pr-remove-item:disabled { cursor: not-allowed; opacity: 0.4; }
+
 .supplier-secondary-button { min-height: 38px; padding: 0 13px; border: 1px solid #d5ddd4; border-radius: 3px; background: transparent; color: #52665b; font-size: 10px; font-weight: 700; }
 .supplier-secondary-button:hover { background: #edf1eb; }
 
@@ -685,6 +723,9 @@ td strong { color: #315347; }
   .po-filters { width: 100%; align-items: stretch; flex-direction: column; }
   .po-status-filter select { width: 100%; }
   .po-items-detail { grid-template-columns: 1fr; }
+  .pr-directory-header { align-items: start; }
+  .pr-filters { width: 100%; align-items: stretch; flex-direction: column; }
+  .pr-status-filter select { width: 100%; }
 }
 
 @media (max-width: 480px) {
@@ -697,4 +738,6 @@ td strong { color: #315347; }
   .supplier-form { grid-template-columns: 1fr; padding: 17px; }
   .supplier-form-wide { grid-column: 1; }
   .supplier-modal-header { padding: 17px; }
+  .pr-edit-item-row { grid-template-columns: minmax(0, 1fr) 90px 28px; gap: 6px; padding: 7px; }
+  .pr-detail-heading { flex-direction: column; gap: 3px; }
 }
