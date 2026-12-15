@@ -5,6 +5,7 @@ import ProductsPage from '../products/ProductsPage'
 import PurchaseOrdersPage from '../purchase-orders/PurchaseOrdersPage'
 import PurchaseRequestsPage from '../purchase-requests/PurchaseRequestsPage'
 import SuppliersPage from '../suppliers/SuppliersPage'
+import WarehousesPage from '../warehouses/WarehousesPage'
 import { fetchDashboardData } from './dashboard-service'
 
 interface DashboardPageProps {
@@ -24,10 +25,11 @@ const navigation = [
   { label: 'Ringkasan', key: 'summary', icon: '01' },
   { label: 'Produk', key: 'products', icon: '02' },
   { label: 'Supplier', key: 'suppliers', icon: '03' },
-  { label: 'Inventori', key: 'inventory', icon: '04' },
-  { label: 'Permintaan', key: 'requests', icon: '05' },
-  { label: 'Pesanan', key: 'orders', icon: '06' },
-  { label: 'Penerimaan', key: 'receipts', icon: '07' },
+  { label: 'Gudang', key: 'warehouses', icon: '04' },
+  { label: 'Inventori', key: 'inventory', icon: '05' },
+  { label: 'Permintaan', key: 'requests', icon: '06' },
+  { label: 'Pesanan', key: 'orders', icon: '07' },
+  { label: 'Penerimaan', key: 'receipts', icon: '08' },
 ]
 
 const statusClass: Record<string, string> = {
@@ -158,7 +160,7 @@ function DashboardPage({ session, onLogout }: DashboardPageProps) {
         </header>
 
         <div className="dashboard-content">
-          {activeNav === 'suppliers' ? <SuppliersPage /> : activeNav === 'products' ? <ProductsPage /> : activeNav === 'inventory' ? <InventoryPage /> : activeNav === 'orders' ? <PurchaseOrdersPage /> : activeNav === 'requests' ? <PurchaseRequestsPage user={session.user} /> : loading ? (
+          {activeNav === 'suppliers' ? <SuppliersPage /> : activeNav === 'warehouses' ? <WarehousesPage /> : activeNav === 'products' ? <ProductsPage /> : activeNav === 'inventory' ? <InventoryPage /> : activeNav === 'orders' ? <PurchaseOrdersPage /> : activeNav === 'requests' ? <PurchaseRequestsPage user={session.user} /> : loading ? (
             <div className="loading-grid" aria-label="Memuat ringkasan">
               {[1, 2, 3, 4].map((item) => <div className="loading-card" key={item} />)}
             </div>
