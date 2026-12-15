@@ -637,6 +637,11 @@ td strong { color: #315347; }
 .products-table th:nth-child(2) { width: 18%; }
 .products-table th:nth-child(3) { width: 20%; }
 
+.warehouses-page { min-width: 0; }
+.warehouse-summary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.warehouse-table { min-width: 760px; }
+.warehouse-code { color: #a55c43; font-size: 9px; letter-spacing: 0.04em; }
+
 .inventory-page { min-width: 0; }
 .inventory-summary { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .inventory-table { min-width: 620px; }
